@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e8edf2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 36px 40px;
+    width: 360px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+    text-align: center;
+    font-size: 20px;
+    margin: 0 0 28px 0;
+    font-weight: 600;
+    color: #222;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+input[type="number"],
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #222;
+    background: white;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    appearance: auto;
+}
+
+input[type="number"]:focus,
+select:focus {
+    outline: none;
+    border-color: #4a90e2;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 16px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#result {
+    background: #d9ece4;
+    border-radius: 6px;
+    padding: 14px;
+    text-align: center;
+    font-size: 15px;
+    color: #333;
+    display: none;
+}
+
+#result.visible {
+    display: block;
+}
